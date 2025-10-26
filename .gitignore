@@ -1,0 +1,6 @@
+.env
+/venv
+.claude/
+*.log
+__pycache__/
+*.pyc
